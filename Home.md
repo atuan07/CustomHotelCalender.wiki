@@ -1,5 +1,11 @@
 ## Welcome to the CustomHotelCalender wiki!
 
+**效果图：**
+***
+
+***
+
+
 **1. 添加依赖：**
       
 ***
