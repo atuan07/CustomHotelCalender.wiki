@@ -1,11 +1,5 @@
 ## Welcome to the CustomHotelCalender wiki!
 
-**效果图：**
-***
-![](https://github.com/atuan07/CustomHotelCalender/blob/master/3.jpg)
-***
-
-
 **1. 添加依赖：**
       
 ***
@@ -49,5 +43,9 @@
                 }).builder();
 
 ***
+
+![效果图](https://github.com/atuan07/CustomHotelCalender/blob/master/3.jpg)
+***
+
 ### ## 有问题就反馈吧！
 
