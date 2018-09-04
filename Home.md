@@ -16,7 +16,7 @@
      Step 2. Add the dependency
 
         dependencies {
-	        implementation 'com.github.atuan07:CustomHotelCalender:V1.0.0'
+	        implementation 'com.github.atuan07:CustomHotelCalender:V1.0.1'
 	    }
 
 ***
