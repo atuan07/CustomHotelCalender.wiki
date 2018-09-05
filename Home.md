@@ -16,7 +16,7 @@
      Step 2. Add the dependency
 
         dependencies {
-	        implementation 'com.github.atuan07:CustomHotelCalender:V1.0.1'
+	        implementation 'com.github.atuan07:CustomHotelCalender:V1.0.2'
 	    }
 
 ***
@@ -27,6 +27,7 @@
              new DatePopupWindow
                 .Builder(MainActivity.this, Calendar.getInstance().getTime(), view)//初始化
                 .setInitSelect(startGroup, startChild, endGroup, endChild)//设置上一次选中的区间状态
+                .setInitDay(false)//默认为true，UI内容为共几天、开始、结束；当为false时,UI内容为共几晚、入住、离开
                 .setDateOnClickListener(new DatePopupWindow.DateOnClickListener() {//设置监听
                     //点击完成按钮后回调返回方法
                     @Override
